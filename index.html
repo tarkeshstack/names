@@ -11,9 +11,9 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Baby Name Generator – Blend Mom & Dad's Names, Find by Meaning, Rashi | Name Mixer</title>
-<meta name="description" content="Free baby name generator: blend mom's and dad's names, or find baby names by meaning, language, rashi and number of letters. Shortlist favourites and share them.">
-<meta name="keywords" content="baby names, baby name generator, blend parents names, baby names with meaning, rashi baby names, Indian baby names, boy names, girl names">
+<title>Name Generator – Baby Names, Business Names, Domain Ideas, Instagram Handles &amp; Gamer Tags | Name Mixer</title>
+<meta name="description" content="Free name generator for everything: baby names, business and brand names, domain ideas, Instagram and TikTok handles, gamer tags, YouTube and podcast names, pet names and group chat names. No sign-up.">
+<meta name="keywords" content="name generator, baby names, business name generator, domain name ideas, instagram username generator, gamer tag generator, youtube channel names, pet names, group chat names, brand name ideas">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://babynames.website/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -23,14 +23,14 @@
 <meta name="theme-color" content="#e8478b">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Name Mixer">
-<meta property="og:title" content="For the cute little one – Baby Name Generator">
-<meta property="og:description" content="Blend mom's and dad's names or find baby names by meaning, language and rashi. Shortlist and share your favourites.">
+<meta property="og:title" content="Name Mixer – Name anything, instantly">
+<meta property="og:description" content="Baby names, brand names, domains, Instagram handles, gamer tags and more. Free, instant, no sign-up.">
 <meta property="og:url" content="https://babynames.website/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://babynames.website/icon-512.png">
-<meta name="twitter:title" content="For the cute little one – Baby Name Generator">
-<meta name="twitter:description" content="Blend mom's and dad's names or find baby names by meaning, language and rashi.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Name Mixer","url":"https://babynames.website/","description":"Baby name generator that blends parents' names and finds names by meaning, language, rashi and length.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<meta name="twitter:title" content="Name Mixer – Name anything, instantly">
+<meta name="twitter:description" content="Baby names, brand names, domains, handles, gamer tags and more. Free and instant.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Name Mixer","url":"https://babynames.website/","description":"Free name generator for baby names, business and brand names, domain ideas, Instagram and TikTok handles, gamer tags, channel names, pet names and group chat names.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
@@ -151,6 +151,23 @@
   .u4 { --uc: #16a34a; } .u3 { --uc: #65a30d; } .u2 { --uc: #d97706; } .u1 { --uc: #dc2626; }
   .pv { margin-top: 8px; padding: 5px 10px; font-size: .78rem; border-radius: 8px; }
   .modal { position: fixed; inset: 0; background: rgba(10,8,14,.72); z-index: 80; overflow: auto; padding: 14px; }
+
+  /* ---- first-screen hook ---- */
+  #hook{position:fixed;inset:0;z-index:9000;display:flex;align-items:center;justify-content:center;padding:18px;background:radial-gradient(circle at 50% 20%,#ffe3ec,#fff4e0 55%,#e9f0ff);}
+  #hook[hidden]{display:none}
+  #hook .hk{max-width:420px;width:100%;text-align:center;color:#3a2a3a}
+  #hook .hkb{font-size:64px;animation:hkf 3s ease-in-out infinite}
+  @keyframes hkf{50%{transform:translateY(-8px) rotate(4deg)}}
+  #hook h2{margin:6px 0 4px;font-size:26px;line-height:1.2}
+  #hook p{margin:0 0 14px;opacity:.8}
+  #hook .hkm{background:#fff;border-radius:18px;padding:14px;box-shadow:0 8px 28px rgba(255,93,143,.25);margin:0 0 16px}
+  #hook .hkm small{display:block;opacity:.65;font-size:13px}
+  #hook .hkm b{display:block;font-size:34px;margin:4px 0;background:linear-gradient(120deg,#ff5d8f,#ff9a3c);-webkit-background-clip:text;background-clip:text;color:transparent;min-height:42px}
+  #hook .hkm i{font-style:normal;font-size:13px;opacity:.7}
+  #hook button{display:block;width:100%;margin:8px 0 0;padding:14px;font-size:17px;border-radius:14px;cursor:pointer;font-weight:700}
+  #hook .hk1{background:linear-gradient(120deg,#ff5d8f,#ff9a3c);color:#fff;border:0}
+  #hook .hk2{background:#fff;color:#c2416b;border:2px solid #ffb3c8}
+  #hook .hkt{font-size:12px;opacity:.6;margin-top:10px}
   .modal[hidden] { display: none; }
   .mbox { max-width: 920px; margin: 0 auto; background: var(--bg); border: 1px solid var(--border); border-radius: 16px; padding: 16px; }
   .mhead { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
@@ -256,8 +273,8 @@
 
   /* festive theme */
   :root { --bg: #fff8f1; --card: #ffffff; --border: #f6d9e4; --accent: #e8478b; --text: #3a2440; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #1d1426; --card: #281b33; --border: #4a2d55; --accent: #ff6fa8; } }
-  body { background: var(--bg) radial-gradient(circle at 8% 0%, rgba(255,196,77,.28), transparent 35%), radial-gradient(circle at 95% 10%, rgba(236,72,153,.18), transparent 38%), radial-gradient(circle at 50% 100%, rgba(59,130,246,.14), transparent 45%) fixed; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1d1426; --card: #281b33; --border: #4a2d55; --accent: #ff6fa8; --text: #f6eef9; --muted: #b8a6c4; } }
+  body { background: radial-gradient(circle at 8% 0%, rgba(255,196,77,.28), transparent 35%), radial-gradient(circle at 95% 10%, rgba(236,72,153,.18), transparent 38%), radial-gradient(circle at 50% 100%, rgba(59,130,246,.14), transparent 45%), var(--bg); background-attachment: fixed; }
   body::before { opacity: .07 !important; }
   .wrap::before { content: ""; display: block; height: 8px; border-radius: 8px; margin-bottom: 14px; background: repeating-linear-gradient(90deg,#ff5d8f 0 40px,#ffc44d 40px 80px,#3bb4a0 80px 120px,#5b8def 120px 160px,#a66cff 160px 200px); }
   .panel { background: var(--card); border-radius: 18px; box-shadow: 0 6px 20px rgba(232,71,139,.10); }
@@ -393,10 +410,125 @@
   @keyframes jDrop { from { opacity: 0; transform: translateY(-60px) rotateX(90deg); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { #jny *, #jny .jworld { animation-duration: .01s !important; transition-duration: .01s !important; } }
   #jnyOpen { font-size: .85rem; padding: 7px 12px; border-radius: 10px; }
+
+  /* ================= Name Mixer hub ================= */
+  body.hubmode::before, body.hubmode::after { display: none !important; }
+  body.hubmode { background: radial-gradient(900px 520px at 8% -8%, color-mix(in srgb, #ec4899 16%, var(--bg)), transparent 62%), radial-gradient(820px 520px at 100% 0%, color-mix(in srgb, #6366f1 16%, var(--bg)), transparent 62%), var(--bg); background-attachment: fixed; }
+  body.hubmode .wrap, body.hubmode #vidBar { display: none; }
+  body:not(.hubmode) #hub { display: none; }
+  #hub { max-width: 980px; margin: 0 auto; padding: 26px 16px 70px; position: relative; z-index: 1; }
+  #hub [hidden] { display: none !important; }
+  #hub .hh { text-align: center; margin: 8px 0 16px; }
+  #hub .hh h1 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 600; font-size: clamp(2.2rem, 10vw, 3.8rem); line-height: 1.04; margin: 0; letter-spacing: -.5px; }
+  #hub .hh h1 span { background: linear-gradient(90deg, #ec4899, #f97316 50%, #6366f1); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  #hub .hh p { color: var(--muted); margin: 10px auto 0; max-width: 36ch; font-size: 1.05rem; }
+  #hub .quick { display: flex; gap: 8px; max-width: 580px; margin: 18px auto 8px; }
+  #hub .quick input { flex: 1; min-width: 0; font: inherit; font-size: 1rem; padding: 14px 16px; border-radius: 16px; border: 2px solid var(--border); background: var(--card); color: var(--text); }
+  #hub .quick input:focus { outline: none; border-color: #ec4899; box-shadow: 0 0 0 4px color-mix(in srgb, #ec4899 18%, transparent); }
+  #hub .quick button, #hub .gbtns .go { border: 0; color: #fff; font-weight: 700; padding: 0 20px; border-radius: 16px; background: linear-gradient(120deg, #ec4899, #f97316); }
+  #hub .ex { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin: 8px 0 22px; }
+  #hub .ex button { font-size: .85rem; padding: 6px 12px; border-radius: 99px; background: var(--card); color: var(--muted); }
+  #hub .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  @media (min-width: 720px) { #hub .tiles { grid-template-columns: repeat(4, 1fr); gap: 14px; } }
+  #hub .tile { position: relative; border: 0; border-radius: 22px; padding: 16px 14px 14px; min-height: 128px; text-align: left; color: #fff; background: linear-gradient(135deg, var(--g1), var(--g2)); box-shadow: 0 12px 26px -14px var(--g1); transition: transform .15s; display: flex; flex-direction: column; gap: 3px; }
+  #hub .tile:hover { transform: translateY(-3px) rotate(-.6deg); }
+  #hub .tile:active { transform: scale(.97); }
+  #hub .tile .te { font-size: 34px; line-height: 1.1; margin-bottom: auto; filter: drop-shadow(0 2px 4px rgba(0,0,0,.2)); }
+  #hub .tile .tt { font-size: 1.02rem; font-weight: 700; line-height: 1.2; text-shadow: 0 1px 2px rgba(0,0,0,.25); }
+  #hub .tile .td { min-height: 2.5em; font-size: .8rem; opacity: .95; line-height: 1.25; text-shadow: 0 1px 2px rgba(0,0,0,.25); }
+  #hub .steps { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin: 24px 0 6px; color: var(--muted); font-size: .9rem; }
+  #hub .steps b { color: var(--text); }
+  #hub .savedlink { text-align: center; margin: 14px 0 0; }
+  #hub .savedlink button { background: var(--card); border-radius: 99px; padding: 8px 16px; }
+  #hub .about { max-width: 62ch; margin: 26px auto 0; text-align: center; color: var(--muted); font-size: .85rem; line-height: 1.5; }
+
+  #hub .gtop { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  #hub .gtop .back { border-radius: 99px; padding: 8px 14px; background: var(--card); }
+  #hub .gtitle { font-family: "Fredoka", system-ui, sans-serif; font-weight: 600; font-size: 1.3rem; }
+  #hub .gpanel { background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 16px; box-shadow: 0 10px 30px -22px rgba(0,0,0,.4); }
+  #hub .glead { color: var(--muted); font-size: .92rem; margin: 0 0 12px; }
+  #hub .gpanel label { display: block; font-size: .8rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  #hub .gpanel input { width: 100%; font: inherit; font-size: 1.15rem; padding: 13px 14px; border-radius: 14px; border: 2px solid var(--border); background: var(--bg); color: var(--text); }
+  #hub .gpanel input:focus { outline: none; border-color: #ec4899; box-shadow: 0 0 0 4px color-mix(in srgb, #ec4899 16%, transparent); }
+  #hub .vibes { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 2px; }
+  #hub .vibes button { padding: 7px 13px; border-radius: 99px; font-size: .9rem; }
+  #hub .vibes button.on { color: #fff; border-color: transparent; background: linear-gradient(120deg, #ec4899, #f97316); font-weight: 600; }
+  #hub .ghint { font-size: .82rem; color: var(--muted); margin: 14px 2px 8px; min-height: 1.2em; }
+  #hub .gseg { display: flex; gap: 8px; margin: 16px 0 12px; }
+  #hub .gseg button { flex: 1; padding: 10px; border-radius: 14px; font-weight: 600; }
+  #hub .gseg button.on { color: #fff; border-color: transparent; background: linear-gradient(120deg, #ec4899, #f97316); }
+  #hub .gout { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media (min-width: 560px) { #hub .gout { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 860px) { #hub .gout { grid-template-columns: repeat(3, 1fr); } }
+  #hub .hc { position: relative; background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 14px 14px 12px; display: flex; flex-direction: column; gap: 4px; animation: hcIn .3s ease both; }
+  @keyframes hcIn { from { opacity: 0; transform: translateY(8px); } }
+  #hub .hcn { font-family: "Fredoka", system-ui, sans-serif; font-weight: 600; font-size: 1.3rem; line-height: 1.2; word-break: break-word; padding-right: 36px; }
+  #hub .hcs { font-size: .85rem; color: var(--muted); }
+  #hub .hcl { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  #hub .hcl a { font-size: .78rem; text-decoration: none; color: var(--accent); border: 1px solid var(--border); border-radius: 99px; padding: 4px 10px; }
+  #hub .hca { display: flex; gap: 8px; margin-top: 8px; }
+  #hub .hca .cp { padding: 6px 14px; border-radius: 99px; font-size: .85rem; font-weight: 600; }
+  #hub .hc .hrt { position: absolute; top: 10px; right: 10px; border: 0; background: none; padding: 4px; color: var(--muted); line-height: 0; }
+  #hub .hc .hrt svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linejoin: round; }
+  #hub .hc .hrt.on svg { fill: #ed4956; stroke: #ed4956; animation: heartPop .35s cubic-bezier(.2,1.6,.4,1); }
+  #hub .moreRow { display: flex; justify-content: center; margin: 16px 0 0; gap: 10px; flex-wrap: wrap; }
+  #hub .moreRow button { padding: 12px 22px; border-radius: 99px; font-weight: 700; border: 0; color: #fff; background: linear-gradient(120deg, #ec4899, #f97316); }
+  #hub .moreRow button.ghost { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+  #hub .empty { text-align: center; color: var(--muted); padding: 30px 10px; grid-column: 1 / -1; }
+  #hub .sv { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 10px 12px; grid-column: 1 / -1; }
+  #hub .sv .sn { flex: 1; min-width: 0; font-family: "Fredoka", system-ui, sans-serif; font-weight: 600; font-size: 1.1rem; word-break: break-word; }
+  #hub .sv .sn small { display: block; font-family: system-ui, sans-serif; font-weight: 400; color: var(--muted); font-size: .75rem; }
+  #hub .sv button { padding: 6px 12px; border-radius: 99px; font-size: .82rem; }
+  .hubback { display: inline-block; margin: 0 0 10px; padding: 8px 14px; border-radius: 99px; font-weight: 600; background: var(--card); }
 </style>
 </head>
-<body>
+<body class="hubmode">
+<div id="hub">
+  <section id="hubHome">
+    <div class="hh">
+      <h1>Name <span>anything.</span></h1>
+      <p>Instant ideas for babies, brands, handles, gamer tags &amp; more. Free, no sign-up.</p>
+    </div>
+    <form class="quick" id="quickForm" autocomplete="off">
+      <input id="quickIn" type="text" placeholder="What are you naming? e.g. my bakery" aria-label="What are you naming?" enterkeyhint="go">
+      <button type="submit">Go ✨</button>
+    </form>
+    <div class="ex" id="quickEx">
+      <button type="button" data-q="cute name for my cat">🐱 my cat</button>
+      <button type="button" data-q="instagram handle for maya">📸 insta handle</button>
+      <button type="button" data-q="fancy coffee shop">☕ coffee shop</button>
+      <button type="button" data-q="valorant gamertag wolf">🎮 gamer tag</button>
+    </div>
+    <div class="tiles">
+      <button class="tile" data-c="baby" style="--g1:#db2777;--g2:#ea580c"><span class="te">👶</span><span class="tt">Baby names</span><span class="td">Blend mom &amp; dad, find by meaning</span></button>
+      <button class="tile" data-c="business" style="--g1:#4f46e5;--g2:#7c3aed"><span class="te">🏢</span><span class="tt">Business &amp; brand</span><span class="td">Names + taglines that stick</span></button>
+      <button class="tile" data-c="domain" style="--g1:#0369a1;--g2:#0891b2"><span class="te">🌐</span><span class="tt">Domain ideas</span><span class="td">Catchy .com, .io &amp; more</span></button>
+      <button class="tile" data-c="handle" style="--g1:#db2777;--g2:#7c3aed"><span class="te">📸</span><span class="tt">Insta / TikTok handle</span><span class="td">Aesthetic usernames to claim</span></button>
+      <button class="tile" data-c="gamer" style="--g1:#16a34a;--g2:#0f766e"><span class="te">🎮</span><span class="tt">Gamer tag</span><span class="td">Clean, edgy or ironic</span></button>
+      <button class="tile" data-c="channel" style="--g1:#dc2626;--g2:#d97706"><span class="te">🎬</span><span class="tt">Channel &amp; podcast</span><span class="td">YouTube, podcast, newsletter</span></button>
+      <button class="tile" data-c="pet" style="--g1:#d97706;--g2:#e11d48"><span class="te">🐾</span><span class="tt">Pet names</span><span class="td">Cute, cool or chaotic</span></button>
+      <button class="tile" data-c="group" style="--g1:#7c3aed;--g2:#c026d3"><span class="te">💬</span><span class="tt">Group chat &amp; team</span><span class="td">Squad names that slap</span></button>
+    </div>
+    <div class="steps"><span><b>1</b> Pick</span><span><b>2</b> Type a word (or don’t)</span><span><b>3</b> Copy or ♥ save</span></div>
+    <div class="savedlink" id="savedLink" hidden><button type="button" data-c="saved">♥ Your saved names (<span id="savedN">0</span>)</button></div>
+    <p class="about">Name Mixer is a free name generator for baby names, business and brand names, domain ideas, Instagram and TikTok handles, gamer tags, YouTube and podcast names, pet names, and group chat names. Everything runs in your browser.</p>
+  </section>
+  <section id="hubGen" hidden>
+    <div class="gtop"><button type="button" class="back" id="gBack">← All names</button><div class="gtitle" id="gTitle"></div></div>
+    <div class="gpanel" id="gPanel">
+      <p class="glead" id="gLead"></p>
+      <label for="gIn" id="gLabel"></label>
+      <input id="gIn" type="text" autocomplete="off" autocapitalize="off" enterkeyhint="go">
+      <div class="vibes" id="gVibes"></div>
+    </div>
+    <div class="gseg"><button type="button" class="on" id="tabIdeas">💡 Ideas</button><button type="button" id="tabSaved">♥ Saved (<span id="gSavedN">0</span>)</button></div>
+    <div class="ghint" id="gHint"></div>
+    <div class="gout" id="gOut"></div>
+    <div class="moreRow" id="gMore"><button type="button" id="gMoreBtn">🔀 More ideas</button></div>
+  </section>
+</div>
 <div class="wrap">
+  <button type="button" class="hubback" id="babyBack">← All names</button>
   <header class="hero"><h1>🍼 For the cute little one 🧸</h1><p>Find a name as special as they are</p></header>
   <div class="panel">
     <div class="seg" id="modeSeg" style="margin-bottom:12px">
@@ -543,6 +675,17 @@
       <div class="wlist" id="wList"></div>
       <div class="wfoot"><button type="button" class="wlink" data-back>← Letters</button><button type="button" class="wgo" id="wHome">Skip to home page →</button></div>
     </div>
+  </div>
+</div>
+<div id="hook" hidden role="dialog" aria-modal="true" aria-label="Welcome">
+  <div class="hk">
+    <div class="hkb">🍼</div>
+    <h2>Find your baby’s perfect name in 30 seconds</h2>
+    <p>Blend Mom &amp; Dad’s names into something new.</p>
+    <div class="hkm"><small id="hkA"></small><b id="hkN"></b><i id="hkI"></i></div>
+    <button type="button" class="hk1" id="hkGo">✨ Try with our names — it’s free</button>
+    <button type="button" class="hk2" id="hkStory">🎬 Watch the 30-sec story first</button>
+    <div class="hkt">No sign-up · works on your phone · share the best ones</div>
   </div>
 </div>
 <div id="jny" hidden role="dialog" aria-modal="true" aria-label="Your baby’s story">
@@ -2292,11 +2435,429 @@ document.querySelectorAll("#modeSeg button").forEach(b => b.onclick = () => setM
 
   let seen = null; try { seen = sessionStorage.getItem("nm_wiz_seen"); } catch (_) {}
   window.wizOpen = open;
-  if (!seen) { try { sessionStorage.setItem("nm_wiz_seen", "1"); } catch (_) {} if (window.jny) window.jny.intro(how => { if (how === "names") open(true, 2); }); else open(true, 1); }
+  window.babyIntro = function () { if (seen) return; seen = "1"; try { sessionStorage.setItem("nm_wiz_seen", "1"); } catch (_) {}
+    const hk = document.getElementById("hook"), T = (n, p) => { try { window.nmTrack && window.nmTrack(n, p || {}); } catch (_) {} };
+    const demo = [["Rohan","Anika","Rohika"],["Arjun","Meera","Armeera"],["Kabir","Siya","Kabiya"],["Ishan","Diya","Ishiya"],["Veer","Anaya","Veeya"]];
+    let di = 0, ht = 0;
+    const show = () => { const d = demo[di++ % demo.length]; document.getElementById("hkA").textContent = d[0] + " + " + d[1]; const el = document.getElementById("hkN"); el.textContent = ""; let k = 0; clearInterval(ht); ht = setInterval(() => { el.textContent = d[2].slice(0, ++k); if (k >= d[2].length) { clearInterval(ht); document.getElementById("hkI").textContent = "✨ a brand-new name"; } }, 110); document.getElementById("hkI").textContent = ""; };
+    const cyc = setInterval(show, 3200);
+    const leave = how => { clearInterval(cyc); clearInterval(ht); hk.hidden = true; T("hook_" + how); };
+    if (hk) {
+      hk.hidden = false; show(); T("hook_view");
+      document.getElementById("hkGo").onclick = () => { leave("names"); open(true, 2); };
+      document.getElementById("hkStory").onclick = () => { leave("story"); if (window.jny) window.jny.intro(how => { if (how === "names") open(true, 2); else open(true, 1); }); else open(true, 1); };
+    } else if (window.jny) window.jny.intro(how => { if (how === "names") open(true, 2); }); else open(true, 1);
+  };
 })();
 
 $("nameA").value = "Rohan"; $("nameB").value = "Anika";
 render();
+</script>
+<script>
+/* ===== Name Mixer hub: local name engine (no APIs) ===== */
+const NMEngine = (function () {
+  "use strict";
+  const V = "aeiouy", isV = c => V.includes(c);
+  const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s;
+  const clean = s => (s || "").toLowerCase().replace(/[^a-z]/g, "");
+  const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
+  const rng = seed => { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
+  const pick = (r, a) => a[Math.floor(r() * a.length)];
+  const shuffle = (r, a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  const CATS = {
+    baby:     { e: "👶", t: "Baby names" },
+    business: { e: "🏢", t: "Business & brand names", label: "What’s it about?", ph: "e.g. coffee, fitness, plants", lead: "Brand names with a tagline. Tap Check to see if the .com is free." },
+    domain:   { e: "🌐", t: "Domain ideas", label: "Your keyword(s)", ph: "e.g. bakery, nova, fit", lead: "Short, catchy domains. We suggest them; tap Check to see if they’re free." },
+    handle:   { e: "📸", t: "Insta / TikTok handles", label: "Your name or interest", ph: "e.g. maya, travel, books", lead: "Aesthetic usernames. Tap a platform to see if it’s taken." },
+    gamer:    { e: "🎮", t: "Gamer tags & screen names", label: "Your name or favourite thing", ph: "e.g. wolf, kai, shadow", lead: "Clean, leet or ironic. Pick your energy." },
+    channel:  { e: "🎬", t: "Channel & podcast names", label: "What’s your topic?", ph: "e.g. cricket, money, cooking", lead: "For YouTube, podcasts and newsletters." },
+    pet:      { e: "🐾", t: "Pet names", label: "Colour or trait (optional)", ph: "e.g. fluffy, brown, tiny", lead: "Cute, cool or chaotic. Add a colour or trait for matching names." },
+    group:    { e: "💬", t: "Group chat & team names", label: "Theme (optional)", ph: "e.g. college, brunch, cricket", lead: "Squad names that actually slap." }
+  };
+
+  const VIBES = {
+    cool:  { pre: ["neo","zen","nova","volt","apex","flux","echo","hyper","onyx","lux","arc","vex"], suf: ["ix","on","ex","os","io","ly","era","ora"], w: ["pulse","drift","orbit","spark","edge","vibe","blaze","shift","wave","riot","haze","glow"] },
+    cute:  { pre: ["tiny","sweet","happy","cosy","honey","peachy","fuzzy","little","bloom","bubble","sunny","dizzy"], suf: ["ie","y","kins","bean","pop","boo","bug","pie"], w: ["bean","bun","pie","button","sprout","pebble","muffin","cloud","petal","sugar","cookie","daisy"] },
+    techy: { pre: ["byte","cyber","data","meta","quant","pixel","stack","logic","synth","cloud","hyper","auto"], suf: ["ify","ly","hub","labs","ai","io","kit","ware","base","flow"], w: ["node","grid","loop","core","sync","stack","pixel","cache","pulse","forge","signal","byte"] },
+    luxe:  { pre: ["maison","aurum","opal","velvet","noir","lumi","soleil","atelier","royal","gilt","ivory","sable"], suf: ["elle","ette","ora","ium","ia","ine","ara"], w: ["velvet","gold","pearl","noir","silk","amber","ivory","opal","crest","muse","sable","linen"] },
+    funny: { pre: ["sir","captain","big","lil","chaos","extra","mega","snack","mister","doctor","cheeky","sassy"], suf: ["zilla","inator","ington","pants","ish","mcface","ola"], w: ["noodle","goblin","potato","waffle","banana","gremlin","pickle","nugget","taco","crumb","bonk","yeet"] },
+    fresh: { pre: ["wild","green","sun","dew","river","moss","fern","aqua","terra","breeze","petal","bloom"], suf: ["leaf","ly","wild","field","bloom","well","grove","ra"], w: ["leaf","moss","dew","meadow","sprout","tide","pine","breeze","fern","bloom","grove","coast"] },
+    edgy:  { pre: ["dark","shadow","ghost","toxic","void","rogue","savage","night","feral","chaos","omen","rebel"], suf: ["x","kill","blade","fang","hex","wraith","core"], w: ["shadow","venom","ghost","fang","rogue","void","hex","omen","viper","reaper","storm","raven"] }
+  };
+  const VK = Object.keys(VIBES);
+  const vb = (r, v) => VIBES[VIBES[v] ? v : pick(r, VK)];
+
+  const STOP = new Set("shop store company business brand startup app about called named my a an the for our new name names idea ideas i me want need find give some to of and with on in is it its account page please make create generate suggest good best nice really very".split(" "));
+  const VWORD = { cute: "cute", cool: "cool", tech: "techy", techy: "techy", ai: "techy", luxury: "luxe", luxe: "luxe", premium: "luxe", elegant: "luxe", funny: "funny", fun: "funny", hilarious: "funny", fresh: "fresh", natural: "fresh", nature: "fresh", organic: "fresh", green: "fresh", edgy: "edgy", dark: "edgy", savage: "edgy", fancy: "luxe", classy: "luxe", cosy: "cute", cozy: "cute", aesthetic: "cute" };
+  const ROUTES = [
+    ["baby", /\b(baby|babies|newborn|son|daughter|boy|girl|toddler)\b/],
+    ["pet", /\b(pet|dog|puppy|cat|kitten|hamster|rabbit|bunny|parrot|fish|horse|turtle)\b/],
+    ["gamer", /\b(gamer|gaming|valorant|fortnite|minecraft|pubg|bgmi|xbox|playstation|steam|twitch|discord|screenname|gamertag|ign)\b/],
+    ["handle", /\b(insta|instagram|tiktok|handle|username|snap|snapchat|reels|twitter)\b/],
+    ["domain", /\b(domain|website|web ?site|url|dotcom)\b/],
+    ["channel", /\b(youtube|channel|podcast|newsletter|vlog|blog)\b/],
+    ["group", /\b(group|chat|team|squad|gang|crew|club|fantasy|league|band)\b/]
+  ];
+
+  function parseSeeds(str) {
+    return (str || "").toLowerCase().split(/[\s,;+&/]+/).map(clean).filter(w => w.length >= 2 && !STOP.has(w) && !VWORD[w]).slice(0, 3);
+  }
+  function smart(text) {
+    const t = (text || "").toLowerCase().replace(/screen ?name/g, "screenname").replace(/web ?site/g, "website");
+    let cat = "business";
+    for (const [c, re] of ROUTES) if (re.test(t)) { cat = c; break; }
+    let vibe = "any";
+    for (const w of t.split(/[^a-z]+/)) if (VWORD[w]) { vibe = VWORD[w]; break; }
+    const rm = ROUTES.find(x => x[0] === cat);
+    const body = cat === "business" ? t : t.replace(new RegExp(rm[1].source, "g"), " ");
+    return { cat, vibe, text: parseSeeds(body).join(" ") };
+  }
+
+  const join = (a, b) => { if (!a || !b) return a + b; if (isV(a.slice(-1)) && isV(b[0])) return a.slice(0, -1) + b; if (a.slice(-1) === b[0]) return a + b.slice(1); return a + b; };
+  const blend = (a, b) => {
+    if (a.length < 3 || b.length < 3) return a + b;
+    for (let k = Math.min(a.length, b.length) - 1; k >= 2; k--) if (a.endsWith(b.slice(0, k))) return a + b.slice(k);
+    return join(a.slice(0, Math.max(2, Math.ceil(a.length * .55))), b.slice(Math.max(1, Math.floor(b.length * .45))));
+  };
+  const blendO = (a, b) => { for (let k = Math.min(a.length, b.length) - 1; k >= 2; k--) if (a.endsWith(b.slice(0, k))) return a + b.slice(k); return null; };
+  const respell = (w, r) => {
+    const o = [];
+    if (/ck/.test(w)) o.push(w.replace("ck", "k"));
+    if (/ph/.test(w)) o.push(w.replace("ph", "f"));
+    if (/^c[aou]/.test(w)) o.push("k" + w.slice(1));
+    if (/er$/.test(w)) o.push(w.slice(0, -2) + "r");
+    if (/y$/.test(w) && w.length > 3) o.push(w.slice(0, -1) + "i");
+    if (/s$/.test(w) && w.length > 3) o.push(w.slice(0, -1) + "z");
+    if (w.length > 5) for (let i = w.length - 2; i > 1; i--) if (isV(w[i]) && !isV(w[i - 1]) && !isV(w[i + 1])) { o.push(w.slice(0, i) + w.slice(i + 1)); break; }
+    if (w.length <= 4 && !isV(w.slice(-1))) o.push(w + w.slice(-1));
+    return o.length ? pick(r, o) : w;
+  };
+
+  const cj = (a, b) => (a.length >= 3 && b.length >= 3 && a !== b && join(a, b) === a + b) ? { n: a + b, d: cap(a) + cap(b) } : { n: join(a, b), d: null };
+  function core(S, v, r, n) {
+    const out = [];
+    const add = (name, disp, k) => {
+      name = name.replace(/[^a-z]/g, "");
+      if (name.length < 3 || name.length > 14) return;
+      if (/(.)\1\1/.test(name) || /[^aeiouy]{5,}/.test(name)) return;
+      out.push({ n: name, d: disp || cap(name), k });
+    };
+    for (let i = 0; i < n; i++) {
+      const B = vb(r, v), s = S.length ? pick(r, S) : pick(r, B.w);
+      const others = S.filter(x => x !== s), s2 = others.length ? pick(r, others) : pick(r, B.w);
+      switch (S.length ? Math.floor(r() * 10) : 10) {
+        case 0: { const x = cj(pick(r, B.pre), s); add(x.n, x.d, "prefix"); break; }
+        case 1: add(join(s, pick(r, B.suf)), null, "suffix"); break;
+        case 2: { const w = pick(r, B.w); add(s + w, cap(s) + cap(w), "compound"); break; }
+        case 3: { const w = pick(r, B.w); add(w + s, cap(w) + cap(s), "compound"); break; }
+        case 4: add(respell(s, r), null, "respelled"); break;
+        case 5: add(join(respell(s, r), pick(r, B.suf)), null, "respelled"); break;
+        case 6: { const w = pick(r, B.w), o = blendO(s, w); if (o) add(o, null, "blend"); else add(s + w, cap(s) + cap(w), "compound"); break; }
+        case 7: add(blend(s, s2), null, "blend"); break;
+        case 8: { const ws = B.w.filter(w => w[0] === s[0]); if (ws.length) { const w = pick(r, ws); add(w + s, cap(w) + cap(s), "alliterate"); } else add(join(s, "ly"), null, "suffix"); break; }
+        case 9: { const x = cj(pick(r, B.pre), s); add(x.n, x.d, "prefix"); break; }
+        default: { const x = cj(pick(r, B.pre), pick(r, B.w)); add(x.n, x.d, "fresh"); }
+      }
+    }
+    return out;
+  }
+
+  const nc = d => "https://www.namecheap.com/domains/registration/results/?domain=" + encodeURIComponent(d);
+  const TL = {
+    cool: ["{k}, but make it iconic.", "The new face of {k}.", "{k} with an edge."],
+    cute: ["{k} that makes you smile.", "Little {k}, big joy.", "Sweet {k}, made with love."],
+    techy: ["{k}, powered up.", "Smarter {k} for everyone.", "{k} without the friction."],
+    luxe: ["Refined {k}.", "{k}, elevated.", "The art of {k}."],
+    funny: ["Serious about {k}. Not much else.", "{k} that doesn’t take itself seriously.", "Good {k}. Questionable jokes."],
+    fresh: ["Naturally better {k}.", "Good {k}, grown right.", "{k}, fresh every day."],
+    edgy: ["{k} without the rules.", "Not your usual {k}.", "{k}, unapologetically."]
+  };
+  const BIZ_SUF = ["Studio", "Co.", "Labs", "Collective", "Hub", "House", "Works", "& Co"];
+  const DT = { techy: [".io", ".ai", ".app"], cool: [".co", ".io", ".xyz"], cute: [".co", ".shop", ".store"], luxe: [".co", ".studio", ".boutique"], funny: [".lol", ".co", ".fun"], fresh: [".co", ".life", ".earth"], edgy: [".xyz", ".gg", ".club"] };
+
+  function business(S, v, r) {
+    const kw = S[0] || "everyday", used = new Set(), out = [];
+    for (const it of core(S, v, r, 70)) {
+      if (used.has(it.n) || S.includes(it.n)) continue; used.add(it.n);
+      const tv = v === "any" ? pick(r, VK) : v, tpl = pick(r, TL[tv]);
+      const sub = tpl.replace("{k}", tpl.startsWith("{k}") ? cap(kw) : kw);
+      const nm = it.d + (r() < .22 ? " " + pick(r, BIZ_SUF) : "");
+      out.push({ name: nm, sub, copy: nm, chips: [{ t: "Check " + it.n + ".com ↗", u: nc(it.n + ".com") }] });
+    }
+    return out;
+  }
+  function domain(S, v, r) {
+    const used = new Set(), out = [];
+    for (const it of core(S, v, r, 90)) {
+      if (it.n.length > 12 || used.has(it.n) || S.includes(it.n)) continue; used.add(it.n);
+      const tv = v === "any" ? pick(r, VK) : v, tl = shuffle(r, DT[tv]).slice(0, 2);
+      out.push({ name: it.n + ".com", sub: "Also try " + tl.map(t => it.n + t).join(" · "), copy: it.n + ".com",
+        chips: [{ t: "Check .com ↗", u: nc(it.n + ".com") }].concat(tl.map(t => ({ t: t + " ↗", u: nc(it.n + t) }))) });
+    }
+    return out;
+  }
+  const PRE = ["its", "the", "real", "hey", "just", "not", "your", "oh", "only"];
+  const HSUF = ["xo", "ofc", "irl", "szn", "era", "hq", "core", "daily", "diaries", "edits", "club", "vibes", "archive", "official", "studio", "co"];
+  function handle(S, v, r) {
+    const B0 = vb(r, v);
+    const base = S.length ? S : [pick(r, B0.w)];
+    const pats = [
+      s => pick(r, PRE) + "." + s, s => s + "." + pick(r, HSUF), s => s + "_" + pick(r, HSUF), s => pick(r, PRE) + s,
+      (s, s2) => s + "." + s2, (s, s2, B) => pick(r, B.w) + "." + s, (s, s2, B) => s + "." + pick(r, B.w),
+      s => s + pick(r, ["07", "99", "24", "26", "01"]), s => s + pick(r, ["core", "era", "szn", "hq", "vibes"]),
+      (s, s2, B) => s + "_" + pick(r, B.w)
+    ];
+    const used = new Set(), out = [];
+    for (let i = 0; i < 90; i++) {
+      const B = vb(r, v), s = pick(r, base), o = base.filter(x => x !== s), s2 = o.length ? pick(r, o) : pick(r, B.w);
+      const h = pick(r, pats)(s, s2, B);
+      if (!/^[a-z0-9._]{3,30}$/.test(h) || /\.\.|__|^[._]|[._]$/.test(h) || used.has(h)) continue; used.add(h);
+      out.push({ name: "@" + h, sub: h.length + " characters", copy: h,
+        chips: [{ t: "Instagram ↗", u: "https://www.instagram.com/" + h + "/" }, { t: "TikTok ↗", u: "https://www.tiktok.com/@" + h }] });
+    }
+    return out;
+  }
+  const GW = ["Sniper", "Slayer", "Main", "Mode", "Clutch", "Rush", "Wolf", "Sage", "Plays", "Gaming", "Prime", "Zero"];
+  const GL = { clean: "Clean", leet: "Leet speak", ironic: "Ironic classic", blend: "Mashup" };
+  function gamer(S, v, r) {
+    const base = S.length ? S : [pick(r, VIBES.edgy.w.concat(VIBES.cool.w))];
+    const leet = w => { const m = { a: "4", e: "3", o: "0", i: "1" }; let idx = [...w].map((c, i) => m[c] ? i : -1).filter(i => i >= 0); idx = shuffle(r, idx).slice(0, 2); return [...w].map((c, i) => idx.includes(i) ? m[c] : c).join(""); };
+    const used = new Set(), out = [];
+    for (let i = 0; i < 70; i++) {
+      const B = vb(r, v), s = pick(r, base), S1 = cap(s);
+      const opts = [
+        ["clean", () => cap(pick(r, B.pre)) + S1], ["clean", () => S1 + pick(r, GW)], ["leet", () => cap(leet(s))],
+        ["ironic", () => "xX" + S1 + "Xx"], ["ironic", () => "xX_" + S1 + "_Xx"], ["clean", () => S1 + "_" + pick(r, ["07", "99", "X", "TTV", "GG", "24"])],
+        ["clean", () => "Lil" + S1], ["clean", () => S1 + "God"], ["clean", () => S1 + ".exe"], ["blend", () => S1 + cap(pick(r, B.w))],
+        ["clean", () => cap(join(s, pick(r, B.suf)))]
+      ];
+      const [k, f] = pick(r, opts), nm = f();
+      if (nm.length < 3 || nm.length > 16 || used.has(nm.toLowerCase())) continue; used.add(nm.toLowerCase());
+      out.push({ name: nm, sub: GL[k], copy: nm, chips: [] });
+    }
+    return out;
+  }
+  const CT = ["The {K} Show", "{K} Daily", "{K} Unfiltered", "Just {K}", "{K} After Dark", "The {K} Club", "{K}ology", "Out of {K}", "{K} Hours", "Hot Take: {K}", "{K} Weekly", "No Filter {K}", "{K} Break", "The {K} Files", "Everything {K}", "{K} Lab", "Late Night {K}", "Zero to {K}", "{K} 101", "The {K} Diaries", "{K} Talk", "Good {K} Only", "The {K} Report", "Unpacking {K}", "{K} Corner"];
+  function channel(S, v, r) {
+    const base = S.length ? S : [pick(r, VIBES.cool.w.concat(VIBES.fresh.w))];
+    const used = new Set(), out = [];
+    for (let i = 0; i < 60; i++) {
+      const B = vb(r, v), s = pick(r, base), K = cap(s), o = base.filter(x => x !== s);
+      let nm;
+      const t = r();
+      if (t < .12 && o.length) nm = pick(r, ["{A} & {B}", "{A} vs {B}", "{A} x {B}"]).replace("{A}", K).replace("{B}", cap(o[0]));
+      else if (t < .3) nm = cap(pick(r, B.pre)) + " " + K;
+      else nm = pick(r, CT).replace("{K}", K);
+      if (used.has(nm.toLowerCase())) continue; used.add(nm.toLowerCase());
+      const slug = nm.toLowerCase().replace(/[^a-z0-9]/g, "");
+      out.push({ name: nm, sub: "Handle idea: @" + slug.slice(0, 24), copy: nm, chips: [{ t: "Search YouTube ↗", u: "https://www.youtube.com/results?search_query=" + encodeURIComponent(nm) }] });
+    }
+    return out;
+  }
+  const PETN = {
+    cute: ["Mochi", "Biscuit", "Waffles", "Peanut", "Pumpkin", "Muffin", "Button", "Bean", "Nugget", "Cupcake", "Honey", "Pickle", "Noodle", "Cookie", "Sprout", "Marshmallow", "Pudding", "Churro", "Boba", "Oreo"],
+    cool: ["Ace", "Nova", "Blu", "Zeus", "Jett", "Loki", "Atlas", "Rogue", "Rex", "Echo", "Storm", "Onyx", "Axel", "Neo", "Kai"],
+    luxe: ["Duchess", "Cleo", "Coco", "Bentley", "Louie", "Gigi", "Sable", "Pearl", "Duke", "Opal", "Ruby", "Maverick", "Prince", "Marquis", "Bella"],
+    funny: ["Meatball", "Bark Twain", "Fluffernutter", "Sir Pounce", "Snacks", "Taco", "Beans", "Walter", "Tater Tot", "Chonk", "Wiggles", "Hamlet", "Bingo", "Toast", "Sausage", "Gremlin"],
+    techy: ["Byte", "Pixel", "Chip", "Cache", "Bit", "Ping", "Widget", "Echo", "Ctrl", "Zip", "Router", "Cookie", "Binary", "Pi"],
+    fresh: ["Willow", "Fern", "Maple", "River", "Clover", "Juniper", "Sage", "Basil", "Poppy", "Olive", "Aspen", "Luna", "Moss", "Hazel", "Birch"],
+    edgy: ["Shadow", "Raven", "Salem", "Phantom", "Hex", "Venom", "Ghost", "Reaper", "Wraith", "Onyx", "Voodoo", "Spooky", "Midnight", "Mortimer", "Omen"]
+  };
+  const PETD = { cute: "Sweet & snuggly", cool: "Effortlessly cool", luxe: "Fancy & fabulous", funny: "Pure chaos energy", techy: "Smart & speedy", fresh: "Natural & calm", edgy: "Mysterious & moody" };
+  const TRAIT = { brown: ["Cocoa", "Mocha", "Biscuit", "Hazel"], black: ["Shadow", "Onyx", "Pepper", "Midnight"], white: ["Snow", "Mochi", "Marshmallow", "Cloud"], golden: ["Honey", "Sunny", "Butterscotch", "Goldie"], grey: ["Smokey", "Ash", "Pebble", "Storm"], gray: ["Smokey", "Ash", "Pebble", "Storm"], orange: ["Ginger", "Pumpkin", "Marmalade", "Mango"], fluffy: ["Fluff", "Cloud", "Teddy", "Pom"], tiny: ["Peanut", "Pip", "Bean", "Button"], small: ["Peanut", "Pip", "Bean", "Button"], big: ["Moose", "Tank", "Bear", "Titan"], spotty: ["Domino", "Oreo", "Pepper", "Dot"], lazy: ["Snooze", "Pillow", "Sleepy", "Nap"], fast: ["Zoom", "Flash", "Dash", "Bolt"], playful: ["Bounce", "Wiggles", "Zippy", "Rascal"] };
+  function pet(S, v, r) {
+    const out = [], used = new Set(), add = (n, sub) => { if (used.has(n.toLowerCase())) return; used.add(n.toLowerCase()); out.push({ name: n, sub, copy: n, chips: [] }); };
+    for (const s of S) {
+      if (TRAIT[s]) TRAIT[s].forEach(n => add(n, "Matches “" + s + "”"));
+      else { add(cap(s) + "ie", "Little " + s); add(cap(s) + "y", "Little " + s); add("Sir " + cap(s), "Distinguished"); add(cap(s) + "ito", "Tiny but mighty"); }
+    }
+    const keys = v === "any" ? shuffle(r, VK) : [v];
+    for (const k of keys) shuffle(r, PETN[k]).slice(0, v === "any" ? 4 : 20).forEach(n => add(n, PETD[k]));
+    return shuffle(r, out);
+  }
+  const GT = ["The {K}s", "{K} Squad", "Team {K}", "{K} Gang", "{K} Crew", "Chaos {K}", "{K} & Friends", "No Thoughts Just {K}", "Dysfunctional {K}", "{K} Anonymous", "The {K} Collective", "{K} HQ", "{K} Support Group", "The Usual {K}s", "Mildly {K}", "{K} Mafia", "Tiny {K} Energy", "Unhinged {K}", "{K} After Hours", "Certified {K}s"];
+  function group(S, v, r) {
+    const base = S.length ? S : [pick(r, ["friday", "brunch", "cricket", "gym", "office", "hostel", "trip", "gossip"])];
+    const used = new Set(), out = [];
+    for (let i = 0; i < 50; i++) {
+      const K = cap(pick(r, base)), nm = pick(r, GT).replace("{K}", K);
+      if (used.has(nm.toLowerCase())) continue; used.add(nm.toLowerCase());
+      out.push({ name: nm, sub: "WhatsApp · Discord · Team name", copy: nm, chips: [] });
+    }
+    return out;
+  }
+  const BUILD = { business, domain, handle, gamer, channel, pet, group };
+  const DEMO = { business: ["coffee", "bake", "plant", "studio", "fit", "paws", "glow", "craft"], domain: ["pixel", "fresh", "nova", "craft", "spark"], handle: ["maya", "aria", "kai", "luna", "noah", "zara"], gamer: ["kai", "wolf", "nova", "zed", "ryu", "blaze"], channel: ["money", "cricket", "cooking", "travel", "gaming", "fitness"], group: ["brunch", "cricket", "college", "gym", "office"] };
+
+  function generate(cat, input, vibe, round, seen) {
+    seen = seen || new Set();
+    const seeds = parseSeeds(input), demo = !seeds.length && !!DEMO[cat];
+    const r = rng(hash(cat + "|" + seeds.join(",") + "|" + vibe + "|" + round));
+    const use = seeds.length ? seeds : (DEMO[cat] ? [pick(r, DEMO[cat])] : []);
+    const cards = []; let tries = 0;
+    while (cards.length < 12 && tries++ < 8) {
+      for (const c of BUILD[cat](use, vibe, r)) {
+        const key = c.name.toLowerCase(); if (seen.has(key)) continue;
+        seen.add(key); cards.push(c); if (cards.length >= 12) break;
+      }
+    }
+    return { cards, demo, seeds: use };
+  }
+  return { CATS, generate, smart, parseSeeds, VIBES };
+})();
+if (typeof module !== "undefined") module.exports = NMEngine;
+
+/* ===== Name Mixer hub: UI ===== */
+(function () {
+  "use strict";
+  const E = NMEngine, $ = id => document.getElementById(id);
+  const T = (n, p) => { try { window.nmTrack && window.nmTrack(n, p || {}); } catch (_) {} };
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.9 4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
+  const VIBES = [["any", "✨ Any"], ["cool", "😎 Cool"], ["cute", "🧸 Cute"], ["techy", "💻 Techy"], ["luxe", "💎 Luxe"], ["funny", "😂 Funny"], ["fresh", "🌿 Fresh"], ["edgy", "🖤 Edgy"]];
+  const toast = m => { const t = $("toast"); if (!t) return; t.textContent = m; t.classList.add("show"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("show"), 1800); };
+
+  let saved = []; try { saved = JSON.parse(localStorage.getItem("nm_hub_saved") || "[]") || []; } catch (_) {}
+  const persist = () => { try { localStorage.setItem("nm_hub_saved", JSON.stringify(saved)); } catch (_) {} };
+  const isSaved = k => saved.some(x => x.k === k);
+
+  const st = { cat: null, vibe: "any", input: "", round: 0, seen: new Set(), cards: [], tab: "ideas", pending: null };
+  let deb = 0;
+
+  function copyText(t) {
+    const done = () => toast("Copied “" + t + "” ✓");
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, fallback); else fallback();
+    function fallback() { const a = document.createElement("textarea"); a.value = t; a.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(a); a.select(); try { document.execCommand("copy"); done(); } catch (_) { toast("Press and hold to copy"); } a.remove(); }
+  }
+  function counts() {
+    $("savedN").textContent = $("gSavedN").textContent = saved.length;
+    $("savedLink").hidden = saved.length === 0;
+  }
+
+  /* ---------- views ---------- */
+  function showHome() {
+    document.body.classList.add("hubmode");
+    $("hubHome").hidden = false; $("hubGen").hidden = true; counts();
+    document.title = "Name Mixer – Name Generator for Baby, Business, Domain, Instagram & Gamer Names";
+    window.scrollTo(0, 0); T("hub_view", { screen: "home" });
+  }
+  function showBaby() {
+    ["wiz", "hook"].forEach(i => { const e = $(i); if (e) e.hidden = true; });
+    document.body.classList.remove("hubmode"); window.scrollTo(0, 0);
+    document.title = "Baby Name Generator – Blend Mom & Dad's Names | Name Mixer";
+    T("hub_view", { screen: "baby" });
+    if (window.babyIntro) window.babyIntro();
+  }
+  function showGen(cat) {
+    const m = E.CATS[cat], p = st.pending; st.pending = null;
+    const same = st.cat === cat;
+    st.cat = cat; st.tab = "ideas";
+    if (p) { st.input = p.text || ""; st.vibe = p.vibe || "any"; } else if (!same) { st.input = ""; st.vibe = "any"; }
+    document.body.classList.add("hubmode");
+    $("hubHome").hidden = true; $("hubGen").hidden = false; $("gPanel").hidden = false;
+    $("gTitle").textContent = m.e + " " + m.t; $("gLead").textContent = m.lead; $("gLabel").textContent = m.label; $("gIn").placeholder = m.ph; $("gIn").value = st.input;
+    document.title = m.t + " – free generator | Name Mixer";
+    paintVibes(); counts(); window.scrollTo(0, 0);
+    T("hub_view", { screen: cat });
+    run(true);
+  }
+  function showSaved() {
+    st.cat = null; st.tab = "saved";
+    document.body.classList.add("hubmode");
+    $("hubHome").hidden = true; $("hubGen").hidden = false; $("gPanel").hidden = true;
+    $("gTitle").textContent = "♥ Your saved names"; paintTabs(); renderSaved(); window.scrollTo(0, 0); T("hub_view", { screen: "saved" });
+  }
+  function paintVibes() {
+    $("gVibes").innerHTML = VIBES.map(v => `<button type="button" data-v="${v[0]}" class="${st.vibe === v[0] ? "on" : ""}">${v[1]}</button>`).join("");
+  }
+  function paintTabs() {
+    $("tabIdeas").classList.toggle("on", st.tab === "ideas"); $("tabSaved").classList.toggle("on", st.tab === "saved");
+  }
+
+  /* ---------- generate ---------- */
+  function run(reset) {
+    if (!st.cat) return;
+    if (reset) { st.seen = new Set(); st.round = 0; st.cards = []; $("gOut").innerHTML = ""; }
+    const g = E.generate(st.cat, st.input, st.vibe, st.round, st.seen);
+    const base = st.cards.length; st.cards = st.cards.concat(g.cards);
+    if (reset) $("gHint").textContent = g.demo ? "Showing examples. Type your own word above ☝️" : "";
+    $("gOut").insertAdjacentHTML("beforeend", g.cards.map((c, i) => cardHTML(c, base + i)).join(""));
+    $("gMore").hidden = false; paintTabs();
+    if (reset) T("hub_generate", { category: st.cat, vibe: st.vibe, typed: st.input ? 1 : 0 });
+  }
+  function cardHTML(c, i) {
+    const k = st.cat + "|" + c.name, on = isSaved(k) ? " on" : "";
+    const links = c.chips && c.chips.length ? `<div class="hcl">${c.chips.map(x => `<a href="${esc(x.u)}" target="_blank" rel="noopener" data-chk="${esc(st.cat)}">${esc(x.t)}</a>`).join("")}</div>` : "";
+    return `<div class="hc" data-i="${i}"><button class="hrt${on}" data-a="save" aria-label="Save ${esc(c.name)}">${HEART}</button><div class="hcn">${esc(c.name)}</div><div class="hcs">${esc(c.sub || "")}</div>${links}<div class="hca"><button class="cp" data-a="copy">Copy</button></div></div>`;
+  }
+  function renderSaved() {
+    $("gHint").textContent = saved.length ? "" : "";
+    $("gMore").hidden = true;
+    if (!saved.length) { $("gOut").innerHTML = '<div class="empty">Nothing saved yet. Tap the ♥ on any name you like.</div>'; return; }
+    $("gOut").innerHTML = saved.map((x, i) => `<div class="sv" data-s="${i}"><div class="sn">${esc(x.n)}<small>${esc((E.CATS[x.c] || {}).e || "")} ${esc((E.CATS[x.c] || {}).t || "")}</small></div><button data-a="scopy">Copy</button><button data-a="sdel" aria-label="Remove">✕</button></div>`).join("") +
+      `<div class="sv" style="justify-content:center;gap:10px"><button data-a="copyall">Copy all</button><button data-a="shareall">Share list</button></div>`;
+  }
+
+  /* ---------- events ---------- */
+  document.addEventListener("click", e => {
+    const hub = $("hub"); if (!hub || !hub.contains(e.target)) return;
+    const t = e.target;
+    let b;
+    if ((b = t.closest(".tile[data-c], .savedlink button[data-c]"))) { const c = b.dataset.c; T("hub_tile", { category: c }); go(c); return; }
+    if ((b = t.closest("#quickEx button"))) { $("quickIn").value = b.dataset.q; quick(); return; }
+    if (t.closest("#gBack")) { go(""); return; }
+    if ((b = t.closest("#gVibes button"))) { st.vibe = b.dataset.v; paintVibes(); run(true); return; }
+    if (t.closest("#tabIdeas")) { if (st.cat) { st.tab = "ideas"; paintTabs(); $("gOut").innerHTML = st.cards.map((c, i) => cardHTML(c, i)).join(""); $("gMore").hidden = false; } else go(lastCat || "business"); return; }
+    if (t.closest("#tabSaved")) { st.tab = "saved"; paintTabs(); renderSaved(); T("hub_saved_open"); return; }
+    if (t.closest("#gMoreBtn")) { st.round++; run(false); T("hub_more", { category: st.cat }); return; }
+    if ((b = t.closest("a[data-chk]"))) { T("hub_check", { category: b.dataset.chk }); return; }
+    const a = t.closest("[data-a]"); if (!a) return; const act = a.dataset.a;
+    const card = t.closest(".hc"), row = t.closest(".sv");
+    if (act === "copy" && card) { const c = st.cards[+card.dataset.i]; copyText(c.copy); T("hub_copy", { category: st.cat }); }
+    else if (act === "save" && card) {
+      const c = st.cards[+card.dataset.i], k = st.cat + "|" + c.name, i = saved.findIndex(x => x.k === k);
+      if (i >= 0) { saved.splice(i, 1); a.classList.remove("on"); } else { saved.push({ k, c: st.cat, n: c.name, v: c.copy }); a.classList.add("on"); toast("Saved ♥"); T("hub_save", { category: st.cat }); }
+      persist(); counts();
+    }
+    else if (act === "scopy" && row) copyText(saved[+row.dataset.s].v);
+    else if (act === "sdel" && row) { saved.splice(+row.dataset.s, 1); persist(); counts(); renderSaved(); }
+    else if (act === "copyall") { copyText(saved.map(x => x.v).join(", ")); T("hub_copyall"); }
+    else if (act === "shareall") {
+      const txt = "My shortlist from Name Mixer:\n" + saved.map(x => "♥ " + x.n).join("\n") + "\n" + location.origin;
+      T("hub_share");
+      if (navigator.share) navigator.share({ text: txt }).catch(() => {}); else { copyText(txt); }
+    }
+  });
+  $("gIn").addEventListener("input", e => { clearTimeout(deb); deb = setTimeout(() => { st.input = e.target.value; run(true); }, 280); });
+  $("gIn").addEventListener("keydown", e => { if (e.key === "Enter") { e.target.blur(); } });
+  $("quickForm").addEventListener("submit", e => { e.preventDefault(); quick(); });
+  function quick() {
+    const txt = $("quickIn").value.trim(); if (!txt) { $("quickIn").focus(); return; }
+    const s = E.smart(txt); T("hub_quick", { category: s.cat });
+    if (s.cat === "baby") { go("baby"); return; }
+    st.pending = { text: s.text, vibe: s.vibe }; go(s.cat);
+  }
+
+  /* ---------- routing ---------- */
+  let lastCat = "";
+  function go(h) {
+    if (h) { if (location.hash === "#" + h) route(); else location.hash = h; }
+    else { history.pushState(null, "", location.pathname + location.search); route(); }
+  }
+  function route() {
+    const h = (location.hash || "").replace("#", "");
+    if (h === "baby") showBaby();
+    else if (h === "saved") showSaved();
+    else if (E.CATS[h]) { lastCat = h; showGen(h); }
+    else showHome();
+  }
+  window.addEventListener("hashchange", route);
+  const bb = $("babyBack"); if (bb) bb.onclick = () => go("");
+  window.nmHubGo = go;
+  route();
+})();
+
 </script>
 </body>
 </html>
